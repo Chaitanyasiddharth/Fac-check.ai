@@ -1,0 +1,44 @@
+{
+  "maintenance": [
+    {
+      "id": "1",
+      "machineId": "m1",
+      "task": "Coolant System Flush",
+      "date": "2023-10-25",
+      "status": "completed",
+      "priority": "medium"
+    },
+    {
+      "id": "2",
+      "machineId": "m3",
+      "task": "Hydraulic Seal Replacement",
+      "date": "2023-10-26",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "3",
+      "machineId": "m2",
+      "task": "Firmware Update v2.4",
+      "date": "2023-10-28",
+      "status": "completed",
+      "priority": "low"
+    },
+    {
+      "id": "b5be",
+      "machineId": "m1",
+      "task": "give service",
+      "date": "2026-01-30",
+      "priority": "medium",
+      "status": "completed"
+    },
+    {
+      "id": "c229",
+      "machineId": "m1",
+      "task": "maaz haircut",
+      "date": "2026-01-30",
+      "priority": "medium",
+      "status": "completed"
+    }
+  ]
+}
